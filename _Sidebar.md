@@ -1,18 +1,9 @@
-[android](android)
-
-[app](app)
-
-certificates
-
-code
-
-job
-
-linux
-playground
-wiki
-games
-links
-sidebar
-start
-
+* [android](android)
+* [app](app)
+* [certificates](certificates)
+* [code](code)
+* [job](job)
+* [linux](linux)
+* [playground](playground)
+* [games](games)
+* [links](links)
