@@ -1,7 +1,7 @@
 ### [dokuwiki](wiki)
 
 * [android](android)
-  * adb
+  * [adb]
   * --
 * [app](app)
 * [certificates](certificates)
