@@ -4,6 +4,7 @@
   * [adb](android_adb)
   * [wlan key](android_wlan_key)
 * [app](app)
+  * [emacs](app_emacs)
 * [certificates](certificates)
 * [code](code)
 * [job](job)
