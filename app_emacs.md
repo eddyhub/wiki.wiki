@@ -1,0 +1,25 @@
+# Emacs
+
+### Cheat sheet
+`CTRL = C`
+
+```
+C-x 0 => delete selected window
+C-x 1 => delete other windows
+C-x 2 => vertical split
+C-x 3 => horizontal split
+C-x h => mark all
+C-h b => show all key bindings associated to the current mode
+```
+### Modes
+
+```
+cua-mode => show only rectangle
+describe-mode => show help page for current mode
+apropos-command => search for a command
+alig-regex => align marked lines to regex
+find-grep-dired => find pattern in file in the current dired dir
+goto-line => go to line number
+load-file => reload .emacs
+delete-selection-mode => replace region on paste
+```
