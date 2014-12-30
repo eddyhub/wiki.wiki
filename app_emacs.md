@@ -22,4 +22,5 @@ find-grep-dired => find pattern in file in the current dired dir
 goto-line => go to line number
 load-file => reload .emacs
 delete-selection-mode => replace region on paste
+ediff-files => diff on files
 ```
