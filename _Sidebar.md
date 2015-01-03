@@ -6,6 +6,7 @@
 * [app](app)
   * [emacs](app_emacs)
   * [svn](app_svn)
+  * [syncthing](app_syncthing)
 * [certificates](certificates)
 * [code](code)
 * [job](job)
