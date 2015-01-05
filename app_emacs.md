@@ -23,4 +23,5 @@ goto-line => go to line number
 load-file => reload .emacs
 delete-selection-mode => replace region on paste
 ediff-files => diff on files
+linum-mode => display line numbers in the left margin
 ```
