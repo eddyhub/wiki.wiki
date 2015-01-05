@@ -9,6 +9,7 @@
   * [syncthing](app_syncthing)
 * [certificates](certificates)
 * [code](code)
+  * [ruby](code_ruby)
 * [job](job)
 * [linux](linux)
 * [playground](playground)
