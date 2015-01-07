@@ -3,6 +3,7 @@
 * [android](android)
   * [adb](android_adb)
   * [wlan key](android_wlan_key)
+  * [nexus 5](android_nexus_5)
 * [app](app)
   * [emacs](app_emacs)
   * [svn](app_svn)
