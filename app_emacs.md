@@ -1,5 +1,11 @@
 # Emacs
 
+### emacs as a daemon
+
+start daemon: ```emacs --daemon```
+
+connect with a client (and create a frame): ```emacsclient -c```
+
 ### Cheat sheet
 `CTRL = C`
 
