@@ -10,7 +10,7 @@
   * [syncthing](app_syncthing)
   * [clavier+](app_clavier)
   * [cygwin](cygwin)
-  * [virtuawin](virtua)
+  * [virtuawin](virtuawin)
 * [certificates](certificates)
 * [code](code)
   * [ruby](code_ruby)
