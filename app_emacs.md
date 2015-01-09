@@ -16,14 +16,19 @@ start daemon: ```emacs --daemon```
 connect with a client (and create a frame): ```emacsclient -c```
 
 ### Cheat sheet
-`CTRL = C`
-
+```
+CTRL = C
+ALT = M
+```
 ```
 C-x 0 => delete selected window
 C-x 1 => delete other windows
 C-x 2 => vertical split
 C-x 3 => horizontal split
 C-x h => mark all
+C-x i => insert file
+M-f => forward word
+M-b => backword word
 C-h b => show all key bindings associated to the current mode
 ```
 ### Modes
