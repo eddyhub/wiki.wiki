@@ -1,5 +1,10 @@
 # Emacs
 
+### Tutorials
+http://www.ibm.com/developerworks/aix/tutorials/au-emacs1/index.html
+http://www.ibm.com/developerworks/aix/tutorials/au-emacs1/index.html
+http://www.ibm.com/developerworks/aix/tutorials/au-emacs1/index.html
+http://www.ibm.com/developerworks/aix/tutorials/au-emacs1/index.html
 ### emacs as a daemon
 
 start daemon: ```emacs --daemon```
