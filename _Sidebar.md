@@ -8,6 +8,8 @@
   * [emacs](app_emacs)
   * [svn](app_svn)
   * [syncthing](app_syncthing)
+  * [clavier+](app_clavier)
+  * [cygwin](cygwin)
 * [certificates](certificates)
 * [code](code)
   * [ruby](code_ruby)
