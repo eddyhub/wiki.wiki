@@ -29,6 +29,7 @@ C-x h => mark all
 C-x i => insert file
 M-f => forward word
 M-b => backword word
+C-u <num> <command> => run "command" "num" times
 C-h b => show all key bindings associated to the current mode
 ```
 ### Modes
