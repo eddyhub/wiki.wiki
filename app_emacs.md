@@ -46,3 +46,9 @@ delete-selection-mode => replace region on paste
 ediff-files => diff on files
 linum-mode => display line numbers in the left margin
 ```
+
+### Mode: buffer-menu
+```
+C-k => Mark that buffer to be deleted and move down
+x => Delete or save marked buffers
+```
