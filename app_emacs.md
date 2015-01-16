@@ -32,7 +32,7 @@ M-b => backword word
 C-u <num> <command> => run "command" "num" times
 C-h b => show all key bindings associated to the current mode
 ```
-### Modes
+### Minor modes
 
 ```
 cua-mode => show only rectangle
@@ -45,6 +45,24 @@ load-file => reload .emacs
 delete-selection-mode => replace region on paste
 ediff-files => diff on files
 linum-mode => display line numbers in the left margin
+```
+
+### Mod: svn-*
+http://www.gusdb.org/wiki/index.php/SubversionInEmacs
+```
+svn-status mode in which the following keys are defined:
+g     - svn-status-update:               run 'svn status -v'
+C-u g - svn-status-update:               run 'svn status -vu'
+=     - svn-status-show-svn-diff         run 'svn diff'
+l     - svn-status-show-svn-log          run 'svn log'
+i     - svn-status-info                  run 'svn info'
+r     - svn-status-revert                run 'svn revert'
+V     - svn-status-resolved              run 'svn resolved'
+U     - svn-status-update-cmd            run 'svn update'
+c     - svn-status-commit-file           run 'svn commit'
+a     - svn-status-add-file              run 'svn add --non-recursive'
+A     - svn-status-add-file-recursively  run 'svn add'
++     - svn-status-make-directory        run 'svn mkdir'
 ```
 
 ### Mode: buffer-menu
