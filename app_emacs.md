@@ -33,8 +33,14 @@ C-u <num> <command> => run "command" "num" times
 C-h b => show all key bindings associated to the current mode
 C-u M-! <shell command> => run shell command and paste the output into current buffer
 ```
-### Minor modes
 
+
+### Emacs functions
+```
+M-x insert-file => insert file into current buffer
+```
+
+### Minor modes
 ```
 cua-mode => show only rectangle
 describe-mode => show help page for current mode
