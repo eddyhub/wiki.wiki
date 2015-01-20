@@ -45,6 +45,7 @@ load-file => reload .emacs
 delete-selection-mode => replace region on paste
 ediff-files => diff on files
 linum-mode => display line numbers in the left margin
+auto-fill-mode => automatic line breaking
 ```
 
 ### Mod: svn-*
