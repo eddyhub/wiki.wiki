@@ -31,6 +31,7 @@ M-f => forward word
 M-b => backword word
 C-u <num> <command> => run "command" "num" times
 C-h b => show all key bindings associated to the current mode
+C-u M-! <shell command> => run shell command and paste the output into current buffer
 ```
 ### Minor modes
 
