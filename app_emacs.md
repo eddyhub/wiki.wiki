@@ -71,3 +71,39 @@ A     - svn-status-add-file-recursively  run 'svn add'
 C-k => Mark that buffer to be deleted and move down
 x => Delete or save marked buffers
 ```
+
+### .emacs.d/init.el
+```
+;disable backup
+(setq backup-inhibited t)
+;disable auto save
+(setq auto-save-default nil)
+;enable auto fill (line break after 80 chars)
+(auto-fill-mode 1)
+
+;highlight matching braces
+;http://emacs-fu.blogspot.de/2009/01/balancing-your-parentheses.html
+(setq show-paren-delay 0)           ; how long to wait?
+(show-paren-mode t)                 ; turn paren-mode on
+(setq show-paren-style 'expression) ; alternatives are 'parenthesis' and 'mixed'
+(set-face-background 'show-paren-match-face "#aaaaaa")
+(set-face-attribute 'show-paren-match-face nil
+        :weight 'bold :underline nil :overline nil :slant 'normal)
+(set-face-foreground 'show-paren-mismatch-face "red")
+(set-face-attribute 'show-paren-mismatch-face nil
+                    :weight 'bold :underline t :overline nil :slant 'normal)
+
+;set history length to unlimited
+(setq history-length t)
+
+(setq inhibit-startup-message t)
+(switch-to-buffer "temp")
+;(load-file "~/.emacs.d/psvn.el")
+
+(require 'package)
+(add-to-list 'package-archives '("melpa" . "http://melpa.org/packages/") t)
+(when (< emacs-major-version 24)
+  ;; For important compatibility libraries like cl-lib
+  (add-to-list 'package-archives '("gnu" . "http://elpa.gnu.org/packages/")))
+(package-initialize)
+```
