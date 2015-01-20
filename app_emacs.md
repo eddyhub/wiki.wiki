@@ -98,7 +98,6 @@ x => Delete or save marked buffers
 
 (setq inhibit-startup-message t)
 (switch-to-buffer "temp")
-;(load-file "~/.emacs.d/psvn.el")
 
 (require 'package)
 (add-to-list 'package-archives '("melpa" . "http://melpa.org/packages/") t)
