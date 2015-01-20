@@ -48,7 +48,7 @@ linum-mode => display line numbers in the left margin
 auto-fill-mode => automatic line breaking
 ```
 
-### Mod: svn-*
+### Mode: svn-*
 http://www.gusdb.org/wiki/index.php/SubversionInEmacs
 ```
 svn-status mode in which the following keys are defined:
@@ -71,6 +71,10 @@ A     - svn-status-add-file-recursively  run 'svn add'
 C-k => Mark that buffer to be deleted and move down
 x => Delete or save marked buffers
 ```
+
+### Installed packages:
+* svn: ```M-x package-install RET psvn RET```
+* puppet ```M-x package-install RET puppet-mode RET```
 
 ### .emacs.d/init.el
 ```
