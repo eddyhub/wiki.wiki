@@ -19,6 +19,7 @@ connect with a client (and create a frame): ```emacsclient -c```
 ```
 CTRL = C
 ALT = M
+Space = SPC
 ```
 ```
 C-x 0 => delete selected window
@@ -32,6 +33,7 @@ M-b => backword word
 C-u <num> <command> => run "command" "num" times
 C-h b => show all key bindings associated to the current mode
 C-u M-! <shell command> => run shell command and paste the output into current buffer
+C-x SPC => rectangle mark mode
 ```
 
 
@@ -44,7 +46,7 @@ M-x ispell-buffer => check the current buffer
 
 ### Minor modes
 ```
-cua-mode => show only rectangle
+rectangle-mark-mode => show rectangles
 describe-mode => show help page for current mode
 apropos-command => search for a command
 alig-regex => align marked lines to regex
