@@ -38,6 +38,8 @@ C-u M-! <shell command> => run shell command and paste the output into current b
 ### Emacs functions
 ```
 M-x insert-file => insert file into current buffer
+M-x ispell-change-dictionary => changes the dictionary for spellchecking
+M-x ispell-buffer => check the current buffer 
 ```
 
 ### Minor modes
