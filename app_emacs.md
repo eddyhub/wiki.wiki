@@ -98,7 +98,11 @@ x => Delete or save marked buffers
  '(linum-mode) ;; display line numbers in the left margin
  '(tool-bar-mode nil nil (tool-bar)) ;; disable toolbar
  '(history-length t) ;; set history length to unlimited
+ '(display-time) ;; show time
+ '(column-number-mode t) ;; Show column number
+ '(line-number-mode t) ;; ; Show line numbers
 )
+
 (setq initial-frame-alist
  '((width . 128) (height . 32)))
 
@@ -123,4 +127,11 @@ x => Delete or save marked buffers
 ;  ;; For important compatibility libraries like cl-lib
 ;  (add-to-list 'package-archives '("gnu" . "http://elpa.gnu.org/packages/")))
 (package-initialize)
+
+;; installed packacges
+;; revive -> save window configuration
+;; puppet-mode -> puppet support
+;; groovy-mode -> groovy support
+;; 
+
 ```
