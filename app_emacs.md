@@ -34,6 +34,11 @@ C-u <num> <command> => run "command" "num" times
 C-h b => show all key bindings associated to the current mode
 C-u M-! <shell command> => run shell command and paste the output into current buffer
 C-x SPC => rectangle mark mode
+C-x r space X => point-to-register -> Save point to register X.
+C-x r s X => c opy-to-register -> Save the region to register X.
+C-x r r X => copy-rectangle-to-register -> Save the selected rectangle to register X.
+C-x r j X => jump-to-register -> Move point to the location given in register X.
+C-x r i X => insert-register -> Insert the contents of register X at point.
 ```
 
 
