@@ -19,6 +19,8 @@
   * [dafault packages](linux_default_packages)
   * [fixubuntu](linux_fixubuntu)
   * [tips](linux_tips)
+* [solaris] (solaris)
+  * [zones cheat sheet] (solaris_zones_cheat_sheet)
 * [playground](playground)
 * [games](games)
 * [links](links)
