@@ -11,6 +11,7 @@
   * [clavier+](app_clavier)
   * [cygwin](cygwin)
   * [virtuawin](virtuawin)
+  * [firefox](app_firefox)
 * [certificates](certificates)
 * [code](code)
   * [ruby](code_ruby)
