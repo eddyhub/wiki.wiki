@@ -95,18 +95,18 @@ x => Delete or save marked buffers
 ### .emacs.d/init.el
 ```
 (custom-set-variables
- '(make-backup-files nil) ;; do not make backup files
- '(auto-save-default nil) ;; disable auto save
- '(inhibit-startup-screen t) ;; no statup screen
- '(inhibit-startup-message t) ;; disable startup message
- '(show-trailing-whitespace t) ;; show spaces
- '(linum-mode) ;; display line numbers in the left margin
- '(tool-bar-mode nil nil (tool-bar)) ;; disable toolbar
- '(history-length t) ;; set history length to unlimited
- '(display-time) ;; show time
- '(column-number-mode t) ;; Show column number
- '(line-number-mode t) ;; ; Show line numbers
-)
+ '(auto-save-default nil)
+ '(column-number-mode t)
+ '(custom-safe-themes (quote ("d677ef584c6dfc0697901a44b885cc18e206f05114c8a3b7fde674fce6180879" "9dae95cdbed1505d45322ef8b5aa90ccb6cb59e0ff26fef0b8f411dfc416c552" "8aebf25556399b58091e533e455dd50a6a9cba958cc4ebb0aab175863c25b9a4" default)))
+ '(display-time nil)
+ '(history-length t)
+ '(inhibit-startup-screen t)
+ '(line-number-mode t)
+ '(linum-mode nil)
+ '(make-backup-files nil)
+ '(show-trailing-whitespace t)
+ '(display-time-mode t)
+ '(tool-bar-mode nil nil (tool-bar)))
 
 (setq initial-frame-alist
  '((width . 128) (height . 32)))
@@ -123,9 +123,6 @@ x => Delete or save marked buffers
 (set-face-attribute 'show-paren-mismatch-face nil
                     :weight 'bold :underline t :overline nil :slant 'normal)
 
-(switch-to-buffer "temp")
-;(load-file "~/.emacs.d/psvn.el")
-
 (require 'package)
 (add-to-list 'package-archives '("melpa" . "http://melpa.org/packages/") t)
 ;(when (< emacs-major-version 24)
@@ -133,12 +130,23 @@ x => Delete or save marked buffers
 ;  (add-to-list 'package-archives '("gnu" . "http://elpa.gnu.org/packages/")))
 (package-initialize)
 
+;; load theme solarized dark
+(load-theme 'solarized-dark t)
+
+(switch-to-buffer "temp")
+;(load-file "~/.emacs.d/psvn.el")
+
 ;; installed packacges
 ;; revive -> save window configuration
 ;; puppet-mode -> puppet support
 ;; groovy-mode -> groovy support
 ;; solarized-theme -> solarized-theme
-;; guru-mode -> guru-mode
-;; 
+;;
+(custom-set-faces
+ ;; custom-set-faces was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
+ )
 
 ```
