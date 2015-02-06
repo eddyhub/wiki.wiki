@@ -137,6 +137,8 @@ x => Delete or save marked buffers
 ;; revive -> save window configuration
 ;; puppet-mode -> puppet support
 ;; groovy-mode -> groovy support
+;; solarized-theme -> solarized-theme
+;; guru-mode -> guru-mode
 ;; 
 
 ```
