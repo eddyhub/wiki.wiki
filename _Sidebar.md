@@ -15,6 +15,7 @@
 * [certificates](certificates)
 * [code](code)
   * [ruby](code_ruby)
+  * [python](code_python)
 * [job](job)
 * [linux](linux)
   * [dafault packages](linux_default_packages)
