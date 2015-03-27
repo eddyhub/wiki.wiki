@@ -39,6 +39,8 @@ C-x r s X => c opy-to-register -> Save the region to register X.
 C-x r r X => copy-rectangle-to-register -> Save the selected rectangle to register X.
 C-x r j X => jump-to-register -> Move point to the location given in register X.
 C-x r i X => insert-register -> Insert the contents of register X at point.
+C-x C-l => downcase-region
+C-x C-u => upcase-region
 ```
 
 
@@ -47,6 +49,9 @@ C-x r i X => insert-register -> Insert the contents of register X at point.
 M-x insert-file => insert file into current buffer
 M-x ispell-change-dictionary => changes the dictionary for spellchecking
 M-x ispell-buffer => check the current buffer 
+M-x downcase-region => convert region to lower case
+M-x upcase-region => convert region to upper case
+
 ```
 
 ### Minor modes
