@@ -97,6 +97,8 @@ x => Delete or save marked buffers
 ### Installed packages:
 * svn: ```M-x package-install RET psvn RET```
 * puppet ```M-x package-install RET puppet-mode RET```
+* tex-smart-umlauts ```M-x package-install RET tex-smart-umlauts RET```
+* solarized-theme ```M-x package-install RET solarized-theme RET```
 
 ### .emacs.d/init.el
 ```
