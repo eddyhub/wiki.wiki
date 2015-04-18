@@ -23,6 +23,7 @@
   * [tips](linux_tips)
 * [solaris] (solaris)
   * [zones cheat sheet] (solaris_zones_cheat_sheet)
+* [bsd] (bsd)
 * [playground](playground)
 * [games](games)
 * [links](links)
