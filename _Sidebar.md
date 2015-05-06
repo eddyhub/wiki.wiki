@@ -7,6 +7,7 @@
 * [app](app)
   * [emacs](app_emacs)
   * [svn](app_svn)
+  * [git](app_git)
   * [syncthing](app_syncthing)
   * [clavier+](app_clavier)
   * [cygwin](cygwin)
