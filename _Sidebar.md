@@ -26,5 +26,7 @@
   * [zones cheat sheet] (solaris_zones_cheat_sheet)
 * [bsd] (bsd)
 * [playground](playground)
+* [recipes](recipes)
+  * [Pfannkuchen](recipes_pfannkuchen)
 * [games](games)
 * [links](links)
