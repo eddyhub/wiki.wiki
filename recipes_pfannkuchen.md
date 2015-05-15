@@ -3,7 +3,7 @@
   * 3 Eier
   * 2 1/2 Glaeser Milch
   * 1 Prise Salz (zum Eiweiss)
-  * 4 Essloefel Zucker
+  * 4 Essloeffel Zucker
   * 250g Mehl
   * 5 Essloeffel Oel
 
