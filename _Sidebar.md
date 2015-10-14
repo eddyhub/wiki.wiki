@@ -5,6 +5,7 @@
   * [wlan key](android_wlan_key)
   * [nexus 5](android_nexus_5)
 * [app](app)
+  * [atom](app_atom)
   * [emacs](app_emacs)
   * [svn](app_svn)
   * [git](app_git)
