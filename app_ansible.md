@@ -1,1 +1,30 @@
 # Ansible
+
+## Inventory file:
+_inventory_
+```
+[servers]
+cloud.example.com ansible_ssh_user=root
+```
+
+## Dependecy file:
+_requirements.yml_ 
+```
+---
+
+- src: willshersystems.sshd
+- src: JasonGiedymin.docker
+```
+
+Download: ansible-galaxy install --roles-path /<paht to roles>/ --role-file requirements.yml --force
+
+## Playbook file:
+_playbook.yml_
+```
+---
+- hosts: cloud.example.com
+  roles:
+    - { role: common }
+    - { role: willshersystems.sshd, sshd_skip_default: false, sshd_PermitRootLogin: without-password, sshd_PasswordAuthentication: no }
+```
+Run: ansible-playbook --inventory=<path to inventory file> playbook.yml
