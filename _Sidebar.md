@@ -14,6 +14,7 @@
   * [cygwin](cygwin)
   * [virtuawin](virtuawin)
   * [firefox](app_firefox)
+  * [ansible](app_ansible)
 * [certificates](certificates)
 * [code](code)
   * [general](code_general)
