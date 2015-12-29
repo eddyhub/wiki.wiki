@@ -15,6 +15,7 @@
   * [virtuawin](virtuawin)
   * [firefox](app_firefox)
   * [ansible](app_ansible)
+  * [docker](app_docker)
 * [certificates](certificates)
 * [code](code)
   * [general](code_general)
