@@ -16,6 +16,7 @@
   * [firefox](app_firefox)
   * [ansible](app_ansible)
   * [docker](app_docker)
+  * [postgres](app_postgres)
 * [certificates](certificates)
 * [code](code)
   * [general](code_general)
