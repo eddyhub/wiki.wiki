@@ -60,7 +60,7 @@ sudo iptables -A OUTPUT -d 91.189.92.11 -j DROP
 
 echo "All done. Enjoy your privacy."
 ```
-Shortcur: `wget -q -O - https://fixubuntu.com/fixubuntu.sh | bash`
+Shortcut: `wget -q -O - https://fixubuntu.com/fixubuntu.sh | bash`
 
 
 Source: https://fixubuntu.com/
