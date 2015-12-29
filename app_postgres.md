@@ -1,7 +1,7 @@
 # PostgreSQL
 
 ## Info
-- database != schema
+- database != schema (http://blog.hagander.net/archives/68-Database-or-schema.html)
 - Query across databases aren't allowed (for schemas these are allowed)
 - connect: `psql --username=postgres`
   - use specific db: `\connect <dbname>`
