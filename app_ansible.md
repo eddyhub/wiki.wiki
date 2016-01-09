@@ -1,5 +1,9 @@
 # Ansible
 
+## Create new Ansible Playbook:
+```
+ansible-galaxy init <playbook-name> --force
+```
 ## Inventory file:
 _inventory_
 ```
