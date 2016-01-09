@@ -20,7 +20,7 @@ _requirements.yml_
 - src: JasonGiedymin.docker
 ```
 
-Download: ansible-galaxy install --roles-path /<paht to roles>/ --role-file requirements.yml --force
+Download: ```ansible-galaxy install --roles-path /<paht to roles>/ --role-file requirements.yml --force```
 
 ## Playbook file:
 _playbook.yml_
@@ -31,4 +31,4 @@ _playbook.yml_
     - { role: common }
     - { role: willshersystems.sshd, sshd_skip_default: false, sshd_PermitRootLogin: without-password, sshd_PasswordAuthentication: no }
 ```
-Run: ansible-playbook --inventory=<path to inventory file> playbook.yml
+Run: ```ansible-playbook --inventory=<path to inventory file> playbook.yml```
