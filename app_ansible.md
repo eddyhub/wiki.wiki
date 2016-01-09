@@ -1,5 +1,10 @@
 # Ansible
 
+## Show all available facts
+```
+ansible -m setup <hostname>
+```
+
 ## Create new Ansible Playbook:
 ```
 ansible-galaxy init <playbook-name> --force
