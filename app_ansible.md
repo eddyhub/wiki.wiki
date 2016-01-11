@@ -36,4 +36,4 @@ _playbook.yml_
     - { role: common }
     - { role: willshersystems.sshd, sshd_skip_default: false, sshd_PermitRootLogin: without-password, sshd_PasswordAuthentication: no }
 ```
-Run: ```ansible-playbook --inventory=<path to inventory file> playbook.yml```
+Run: ```ansible-playbook --inventory-file=<path to inventory file> playbook.yml```
