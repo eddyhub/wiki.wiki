@@ -5,9 +5,9 @@
 ansible -m setup <hostname>
 ```
 
-## Create new Ansible Playbook:
+## Create new Ansible role:
 ```
-ansible-galaxy init <playbook-name> --force
+ansible-galaxy init <role-name> --force
 ```
 ## Inventory file:
 _inventory_
