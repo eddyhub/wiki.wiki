@@ -17,6 +17,7 @@
   * [ansible](app_ansible)
   * [docker](app_docker)
   * [postgres](app_postgres)
+  * [intellij idea](app_intellij_idea)
 * [certificates](certificates)
 * [code](code)
   * [general](code_general)
