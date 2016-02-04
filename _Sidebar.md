@@ -35,5 +35,6 @@
 * [playground](playground)
 * [recipes](recipes)
   * [Pfannkuchen](recipes_pfannkuchen)
+  * [Marmor Gugelhupf](recipes_marmor_gugelhupf)
 * [games](games)
 * [links](links)
