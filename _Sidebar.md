@@ -37,4 +37,5 @@
   * [Pfannkuchen](recipes_pfannkuchen)
   * [Marmor Gugelhupf](recipes_marmor_gugelhupf)
 * [games](games)
+* [cloudkey](cloudkey)
 * [links](links)
