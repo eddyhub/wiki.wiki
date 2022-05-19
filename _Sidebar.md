@@ -27,6 +27,7 @@
 * [job](job)
 * [linux](linux)
   * [dafault packages](linux_default_packages)
+  * [Arch](arch)
   * [fixubuntu](linux_fixubuntu)
   * [tips](linux_tips)
 * [solaris] (solaris)
