@@ -13,7 +13,7 @@ options rd.luks.name=<UUID>=root_disk root=/dev/mapper/root_disk rw
 # Audio
 - `acman -Sy --needed alsa`
 - `pacman -Sy --needed sof-firmware`
-
+- `systemctl --user enable wireplumber@[USER_NAME].service
 # Packages
 ```
 makepkg
